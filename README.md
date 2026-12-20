@@ -5,21 +5,6 @@
 
 ---
 
-## 📌 Table of Contents
-
-- [✨ Features](#-features)
-- [🛠️ Tech Stack](#️-tech-stack)
-- [📁 Project Structure](#-project-structure)
-- [⚙️ Installation and Setup](#️-installation-and-setup)
-- [🚀 Usage](#-usage)
-- [🗄️ Database Structure](#️-database-structure)
-- [⚠️ Limitations](#️-limitations)
-- [🔮 Future Improvements](#-future-improvements)
-- [👩‍💻 Author](#-author)
-- [📄 License](#-license)
-
----
-
 ## ✨ Features
 
 ### 👤 Passenger Module
