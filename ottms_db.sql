@@ -2,6 +2,7 @@
 CREATE DATABASE ottms_db;
 USE ottms_db;
 
+
 -- Users Table
 CREATE TABLE users (
   id INT PRIMARY KEY AUTO_INCREMENT,
