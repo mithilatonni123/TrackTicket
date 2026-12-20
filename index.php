@@ -3,14 +3,15 @@ require_once __DIR__ . '/includes/db.php';
 $announcements = $conn->query('SELECT title, message, created_at FROM announcements ORDER BY created_at DESC LIMIT 3');
 $publicTrains = $conn->query('SELECT t.id, t.name, t.from_station, t.to_station, t.departure_time, t.seats, GROUP_CONCAT(CONCAT(c.class_name, ": BDT ", FORMAT(c.fare, 0)) ORDER BY c.fare SEPARATOR ", ") AS classes FROM trains t LEFT JOIN train_classes c ON c.train_id = t.id GROUP BY t.id, t.name, t.from_station, t.to_station, t.departure_time, t.seats ORDER BY t.from_station, t.to_station, t.name');
 
+
 ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="OTTMS - Your journey, simplified. Book and manage train tickets online.">
-<title>OTTMS | Your Journey Starts Here</title>
+<meta name="description" content="TrackTicket" - Your journey, simplified. Book and manage train tickets online.">
+<title>TrackTicket | Your Journey Starts Here</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
